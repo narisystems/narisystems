@@ -2,8 +2,6 @@
 
 **Product manager and solo app builder.** In 2026 I took five Android apps from idea to Google Play: choosing what to build, defining the product, testing on real devices, launching, and measuring what happened.
 
-I'm looking for a product management role.
-
 🌐 [narisystems.net](https://narisystems.net)
 
 ---
