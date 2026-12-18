@@ -1,8 +1,8 @@
 # How I choose, build and ship apps
 
-I'm a solo product owner. Over about six months I picked, built and launched five Android apps under the NaRiSystems name. This page describes the system behind them: how I decide what to build, what I refuse to build, and how I keep the work repeatable.
+I set myself a challenge: take a real app all the way to production, and make it good enough to stand next to the best in its category. Over about six months that became six Android apps under the NaRiSystems name. This page describes the system behind them: how I decide what to build, what I refuse to build, and how I keep the work repeatable.
 
-> **How I work with AI.** I use AI tools heavily: for market research, for first drafts of specs, and for much of the code. I write the briefs, make the product decisions, test every build on a real phone, and own the outcomes. The case studies describe decisions I made, not code I typed.
+> **A collaboration between me and AI.** I took the product role. AI did much of the market research, the first drafts of specs, and much of the code. I wrote the briefs, made the product decisions, tested every build on a real phone, and own the outcomes. The case studies describe decisions I made, not code I typed.
 
 ## 1. Choosing what to build
 

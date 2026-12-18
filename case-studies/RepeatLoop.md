@@ -1,7 +1,7 @@
 # RepeatLoop — a habit tracker that doesn't punish you
 
 **Android habit tracker built around forgiving streaks, no ads and no subscription.**
-Solo-built under NaRiSystems · Live on Google Play (Production) since 30 Sep 2026 · $9.99 one-time premium unlock
+Built by one person with AI, under NaRiSystems · Live on Google Play (Production) since 30 Sep 2026 · $9.99 one-time premium unlock
 
 > Source code is private (available on request). This page is the product story.
 
@@ -33,7 +33,7 @@ App #2 was chosen on purpose to diversify away from the first app, not to repeat
 Internal testing, then Closed testing (12 testers × 14 days), then Production on 30 Sep. A post-launch update added anonymous analytics and the premium-date fix.
 
 
-## Takeaways for another PM
+## What I took from it
 1. When one bet is unproven, diversify the market risk and keep the technical risk low.
 2. Mine reviews for complaints, then turn each complaint into a product rule.
 3. Test upgrades on real data, because the worst bugs live in migrations.

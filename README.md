@@ -1,6 +1,8 @@
 # Hi 👋
 
-**Product manager and solo app builder.** In 2026 I took five Android apps from idea to Google Play: choosing what to build, defining the product, testing on real devices, launching, and measuring what happened.
+This started as a personal challenge: **could I take a real app all the way to production?** Not a demo or a prototype, but an app that is live on Google Play, with real users, real updates and real support, and good enough to stand next to the best apps in its category.
+
+It turned into six. I did it as a **collaboration between me and AI**. I was the product person, and AI did much of the research, drafting and coding. I set the direction, made the calls, tested every build on a real phone, and owned what shipped. This page shows what came out of that, including what went wrong.
 
 🌐 [narisystems.net](https://narisystems.net)
 
@@ -8,7 +10,7 @@
 
 ## What I've shipped
 
-Five apps under **NaRiSystems**. Each has a short write-up covering the problem, why I chose it, the trade-offs, and what I learned. The source code is private and available on request.
+Six Android apps under **NaRiSystems**. Each has a short write-up covering the problem, why I chose it, the trade-offs, and what I learned. The source code is private and available on request.
 
 | App | What it does | Model | Write-up | Store |
 |---|---|---|---|---|
@@ -17,24 +19,25 @@ Five apps under **NaRiSystems**. Each has a short write-up covering the problem,
 | **DueHawk** | Never miss a renewal: insurance, licences, passports | Free + one-time unlock | [Case study](case-studies/DueHawk.md) | [Google Play](https://play.google.com/store/apps/details?id=com.duehawk.app) |
 | **GiftMagpie** | A private log of who you gave what, plus reminders | Free + $4.99 once | [Case study](case-studies/GiftMagpie.md) | [Google Play](https://play.google.com/store/apps/details?id=com.giftmagpie.app) |
 | **Heron** | A quiet, ad-free water reminder | Free + optional support | [Case study](case-studies/Heron.md) | [Google Play](https://play.google.com/store/apps/details?id=com.narisystems.heronwater) |
+| **Furry Love** | Pet vaccines, medications, vet visits and documents | Free + $9.99 once | [Case study](case-studies/FurryLove.md) | [Google Play](https://play.google.com/store/apps/details?id=com.narisystems.furrylove) |
 
 The other public repositories on this account are the websites and privacy policies for these apps.
 
-## How I think about product
+## How it was done
 
 📄 **[How I choose, build and ship apps](case-studies/HowIShipApps.md)** is the best place to start. It covers:
 - the filters I use to decide what to build, and the ideas I rejected
 - treating apps as time-boxed experiments, with success criteria set in advance
 - pricing principles (free tier builds trust, paid tier sells depth, launch with limits you can loosen)
+- how the AI collaboration worked, including the multi-agent approach I tried and dropped
 - a launch playbook, and why I check my own measurement before believing it
 
-## What I'd bring to a team
+## What I took from it
 
-- **Judgment under uncertainty.** I decide what *not* to build, and I set the numbers that will prove me right or wrong before I launch.
-- **End-to-end ownership.** Research, scope, pricing, store listing, privacy, testing, launch and iteration. I've done the whole loop, solo.
-- **Working with engineering and AI tools.** I write precise briefs, review the output critically, and test on real devices.
-- **Honest reporting.** My write-ups include what went wrong: broken measurement, a missed competitor, a reversed pricing call.
+- **Shipping is the real test.** The hard parts were the unglamorous ones: reminders that fire reliably, upgrades that don't lose data, privacy statements that match the app, and measurements you can trust.
+- **AI is a strong collaborator, not a replacement for judgment.** It's fast at drafting and building. The decisions about what to build, what to cut and what to say no to were still mine.
+- **Honest write-ups beat polished ones.** Each page includes what I got wrong.
 
 ---
 
-*Everything here is my own work. The write-ups explain decisions, so read them as a PM portfolio rather than a code showcase.*
+*The write-ups explain decisions, so read them as a record of how the work was done, not a code showcase.*

@@ -1,7 +1,7 @@
 # DueHawk — never miss a renewal
 
 **Private, offline Android tracker for everything that expires: insurance, licences, passports, registrations, warranties and memberships.**
-Solo-built under NaRiSystems · Live on Google Play since late Oct 2026 · One-time premium unlock
+Built by one person with AI, under NaRiSystems · Live on Google Play since late Oct 2026 · One-time premium unlock
 
 > Source code is private (available on request). This page is the product story.
 
@@ -33,7 +33,7 @@ Internal testing, then Closed testing, then Production access on 22 Oct 2026 wit
 
 - **Next update:** in-app rate and feedback prompts, and anonymous usage analytics, with the listing, privacy policy and data-safety form updated to match.
 
-## Takeaways for another PM
+## What I took from it
 1. Define what your product is *not*, especially next to your own other products.
 2. When a feature is half the product (here, reminders), make it reliable before adding anything else.
 3. Keep trust-building features free and charge for convenience and depth.

@@ -1,7 +1,7 @@
 # GiftMagpie — a cheap probe for the holiday gift window
 
 **Private, offline Android app that remembers who you gave what, when, and what you spent.**
-Solo-built under NaRiSystems · Live on Google Play since 24 Oct 2026 · six languages · $4.99 one-time unlock
+Built by one person with AI, under NaRiSystems · Live on Google Play since 24 Oct 2026 · six languages · $4.99 one-time unlock
 
 > Source code is private (available on request). This page is the product story.
 
@@ -35,7 +35,7 @@ Built in about a week from a reusable app template, then Internal testing → Cl
 Crash reporting and anonymous, content-free usage analytics from day one, since the traction read is the point of a probe. The decision window is 90 days from launch, read alongside my other apps.
 
 
-## What I'd tell another PM
+## What I took from it
 1. A probe needs a stated failure condition *before* you start, or it quietly becomes a flagship.
 2. Check the competitor landscape twice. My first pass missed direct competitors.
 3. Let real-device use break your data model early, while changing it is cheap.

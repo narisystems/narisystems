@@ -1,7 +1,7 @@
 # Heron — a quiet water reminder, built as a capped experiment
 
 **Gentle, ad-free water reminder and drink tracker for Android.**
-Solo-built under NaRiSystems · Live on Google Play since 16 Nov 2026 · Free, with an optional "Supporter" purchase ($2.49 / $4.99 / $9.99)
+Built by one person with AI, under NaRiSystems · Live on Google Play since 16 Nov 2026 · Free, with an optional "Supporter" purchase ($2.49 / $4.99 / $9.99)
 
 > Source code is private (available on request). This page is the product story.
 
@@ -32,7 +32,7 @@ This one is a good example of a decision I made with eyes open.
 Closed testing from about 31 Oct 2026, Production access approved in about two days, and live on 16 Nov. After launch, the crash-monitoring issues were all resolved within a few weeks, with no new ones in the following month.
 
 
-## Takeaways for another PM
+## What I took from it
 1. It's fine to try a weak-looking market if you cap the cost and define the question in advance.
 2. Pre-commit to the numbers that will decide the outcome.
 3. If you won't gate a feature behind a paywall in good conscience, say so, and price the purchase as support.

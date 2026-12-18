@@ -1,7 +1,7 @@
 # SubEagle — my first app, and a lesson in discovery
 
 **Local-first Android subscription and bill tracker. No bank linking, no account.**
-Solo-built under NaRiSystems · Live on Google Play (Production) · Free tier plus premium ($3.99/mo or $24.99/yr)
+Built by one person with AI, under NaRiSystems · Live on Google Play (Production) · Free tier plus premium ($3.99/mo or $24.99/yr)
 
 > Source code is private (available on request). This page is the product story.
 
@@ -31,7 +31,7 @@ The average person juggles many subscriptions and has no single view of what the
 ## Where it stands
 - **Next:** a V2 with a browse-first way to add subscriptions, plus a privacy fix I found myself (an analytics event that could include a subscription name, which contradicted my own privacy policy, now being changed to a count only).
 
-## Takeaways for another PM
+## What I took from it
 1. A clear positioning gap isn't enough. Discovery needs its own plan from day one.
 2. Verify that your measurement works before you trust it.
 3. Hold your own product to the claims you make in your privacy policy.
