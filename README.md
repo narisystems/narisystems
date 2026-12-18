@@ -12,14 +12,14 @@ It turned into six. I did it as a **collaboration between me and AI**. I was the
 
 Six Android apps under **NaRiSystems**. Each has a short write-up covering the problem, why I chose it, the trade-offs, and what I learned. The source code is private and available on request.
 
-| App | What it does | Model | Write-up | Store |
-|---|---|---|---|---|
-| **SubEagle** | Track subscriptions and bills, with no bank linking | Free + subscription | [Case study](case-studies/SubEagle.md) | [Google Play](https://play.google.com/store/apps/details?id=com.tracksub.app.free) |
-| **RepeatLoop** | Habit tracker with forgiving streaks | Free + $9.99 once | [Case study](case-studies/RepeatLoop.md) | [Google Play](https://play.google.com/store/apps/details?id=com.repeatloop.app.free) |
-| **DueHawk** | Never miss a renewal: insurance, licences, passports | Free + one-time unlock | [Case study](case-studies/DueHawk.md) | [Google Play](https://play.google.com/store/apps/details?id=com.duehawk.app) |
-| **GiftMagpie** | A private log of who you gave what, plus reminders | Free + $4.99 once | [Case study](case-studies/GiftMagpie.md) | [Google Play](https://play.google.com/store/apps/details?id=com.giftmagpie.app) |
-| **Heron** | A quiet, ad-free water reminder | Free + optional support | [Case study](case-studies/Heron.md) | [Google Play](https://play.google.com/store/apps/details?id=com.narisystems.heronwater) |
-| **Furry Love** | Pet vaccines, medications, vet visits and documents | Free + $9.99 once | [Case study](case-studies/FurryLove.md) | [Google Play](https://play.google.com/store/apps/details?id=com.narisystems.furrylove) |
+| App | What it does | Model | Write-up | Website | Store |
+|---|---|---|---|---|---|
+| **SubEagle** | Track subscriptions and bills, with no bank linking | Free + subscription | [Case study](case-studies/SubEagle.md) | [narisystems.net/subeagle](https://narisystems.net/subeagle/) | [Google Play](https://play.google.com/store/apps/details?id=com.tracksub.app.free) |
+| **RepeatLoop** | Habit tracker with forgiving streaks | Free + $9.99 once | [Case study](case-studies/RepeatLoop.md) | [narisystems.net/repeatloop](https://narisystems.net/repeatloop/) | [Google Play](https://play.google.com/store/apps/details?id=com.repeatloop.app.free) |
+| **DueHawk** | Never miss a renewal: insurance, licences, passports | Free + one-time unlock | [Case study](case-studies/DueHawk.md) | [narisystems.net/duehawk](https://narisystems.net/duehawk/) | [Google Play](https://play.google.com/store/apps/details?id=com.duehawk.app) |
+| **GiftMagpie** | A private log of who you gave what, plus reminders | Free + $4.99 once | [Case study](case-studies/GiftMagpie.md) | [narisystems.net/giftmagpie](https://narisystems.net/giftmagpie/) | [Google Play](https://play.google.com/store/apps/details?id=com.giftmagpie.app) |
+| **Heron** | A quiet, ad-free water reminder | Free + optional support | [Case study](case-studies/Heron.md) | [narisystems.net/heron](https://narisystems.net/heron/) | [Google Play](https://play.google.com/store/apps/details?id=com.narisystems.heronwater) |
+| **Furry Love** | Pet vaccines, medications, vet visits and documents | Free + $9.99 once | [Case study](case-studies/FurryLove.md) | [narisystems.net/furrylove](https://narisystems.net/furrylove/) | [Google Play](https://play.google.com/store/apps/details?id=com.narisystems.furrylove) |
 
 The other public repositories on this account are the websites and privacy policies for these apps.
 
