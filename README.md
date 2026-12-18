@@ -2,7 +2,7 @@
 
 This started as a personal challenge: **could I take a real app all the way to production?** Not a demo or a prototype, but an app that is live on Google Play, with real users, real updates and real support, and good enough to stand next to the best apps in its category.
 
-It turned into six. I did it as a **collaboration between me and AI**. I was the product person, and AI did much of the research, drafting and coding. I set the direction, made the calls, tested every build on a real phone, and owned what shipped. This page shows what came out of that, including what went wrong.
+It turned into six apps and a games website. I did it as a **collaboration between me and AI**. I was the product person, and AI did much of the research, drafting and coding. I set the direction, made the calls, tested every build on a real phone, and owned what shipped. This page shows what came out of that, including what went wrong.
 
 🌐 [narisystems.net](https://narisystems.net)
 
@@ -22,6 +22,12 @@ Six Android apps under **NaRiSystems**. Each has a short write-up covering the p
 | **Furry Love** | Pet vaccines, medications, vet visits and documents | Free + $9.99 once | [Case study](case-studies/FurryLove.md) | [narisystems.net/furrylove](https://narisystems.net/furrylove/) | [Google Play](https://play.google.com/store/apps/details?id=com.narisystems.furrylove) |
 
 The other public repositories on this account are the websites and privacy policies for these apps.
+
+## Also: a games website
+
+| Site | What it is | Write-up |
+|---|---|---|
+| **Classic Games Parlor** | Free browser games (solitaire, minesweeper, hearts, checkers, word puzzles) built to be found through search. No ads, cookies or sign-up. | [Case study](case-studies/ClassicGamesParlor.md) · [classicgamesparlor.com](https://classicgamesparlor.com) |
 
 ## How it was done
 
